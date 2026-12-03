@@ -2,7 +2,7 @@
 
 **Sound stochastic Lyapunov certificates for high-dimensional physical systems, via invertible latent transports.**
 
-> **Correction (December 2026):** a soundness audit found that the interval enclosure of `tanh'` in `sbounds/nets.py` is not a valid enclosure. With corrected enclosures the factorised certified fraction on the 8-D arm is 0%, not 65%. The interval Ito trace result and the linear C-MAPSS result still hold. Audited results: https://sehajr-singhs.github.io/lyapunov-bounds/
+> **Correction (December 2026):** a soundness audit found that the interval enclosure of `tanh'` in `sbounds/nets.py` is not a valid enclosure. With corrected enclosures the factorised certified fraction on the 8-D arm is 0%, not 65%. The interval Ito trace result and the linear C-MAPSS result still hold. Audited results: https://sehajr-singhs.github.io/stochastic-latent-bounds/
 
 
 A trained world model plus a learned diffeomorphism turn a stochastic physical system into
