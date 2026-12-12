@@ -90,7 +90,7 @@
 
 <div class="intro">
   <p class="lede">Where the Dimension Wall Is. Sound stochastic Lyapunov certificates with audited enclosures.</p>
-  <p class="muted" style="font-size:14px"><a href="https://sehajr-singhs.github.io/">Sehaj Randhir Singh</a>. Preprint, 2026.</p>
+  <p class="muted" style="font-size:14px"><a href="https://sehajr-singhs.github.io/">Sehaj Randhir Singh</a>. Under review at Learning for Dynamics and Control (L4DC) 2027, sole author, submitted November 14, 2026. This is a different, stochastic stability condition from the deterministic TCCML paper.</p>
   <p>Learned Lyapunov functions are usually checked by sampling, and passing every sample says nothing about the states between them. For stochastic systems there's a second problem: with additive noise the classical decrease condition certifies the empty set, so a verifier has to target the condition that actually holds, practical stability to an explicit noise ball.</p>
   <p>This project builds that verifier for a learned latent architecture, runs it from 8 to 200 dimensions, audits its own implementation, and reports what survives. The Itô bound result holds. The headline 8-D result did not survive the audit, and sampling never noticed.</p>
   <div class="stats"><div><b>2,700&times;</b>tighter Itô bound at the equilibrium (8.1e-5 vs 0.22)</div><div><b>65% &rarr; 0%</b>8-D certified fraction after the audit</div><div><b>0</b>violations found by sampling on that same model</div><div><b>100% vs 0%</b>factor vs full search, real turbofan data (linear)</div></div>
@@ -123,7 +123,7 @@
   title  = {Where the Dimension Wall Is: Sound Stochastic Lyapunov Certificates with Audited Enclosures},
   author = {Singh, Sehaj Randhir},
   year   = {2026},
-  note   = {Preprint}
+  note   = {Under review at L4DC 2027}
 }</pre>
 
 <footer>Every number is read from results/*.json and the soundness audit in the repository. &middot; <a href="https://sehajr-singhs.github.io/">Sehaj Randhir Singh</a></footer>
